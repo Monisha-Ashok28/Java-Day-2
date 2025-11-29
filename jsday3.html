@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Day3</title>
+</head>
+<body>
+     <script>
+        //Task 1
+        document.write("Task 1"+"<br>");
+        let num = 5;
+        if (num > 0) {
+            document.write("The number is positive.");
+        } 
+        document.write("<br>"+"<br>");
+
+        //Task 2
+        document.write("Task 2"+"<br>");
+        const age = 16;
+        const minimumLegalAge = 18;
+        if (age >= minimumLegalAge) {
+            document.write("The person is an adult.");
+            } else {
+            document.write("The person is a minor.");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 3
+        document.write("Task 3"+"<br>");
+        let number = 4;
+        if (number % 2 === 0) {
+            document.write(`${number} is even.`);
+            } else {
+            document.write(`${number} is odd.`);
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 4
+        document.write("Task 4"+"<br>");
+        let score = 92;
+        if (score >= 90) {
+            document.write("Grade: A");
+        } else if (score >= 80) {
+            document.write("Grade: B");
+        } else if (score >= 70) {
+            document.write("Grade: C");
+        } else if (score >= 60) {
+            document.write("Grade: D");
+        } else {
+            document.write("Grade: F");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 5
+        document.write("Task 5"+"<br>");
+        let age1 = 16;
+        if (age1 >= 18) {
+            document.write("The person is eligible for a driver's license (for a non-transport vehicle).");
+        } else {
+            document.write("The person is not eligible for a driver's license yet.");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 6
+        document.write("Task 6"+"<br>");
+        const isLoggedIn = true;
+        const isAdmin = true;
+        if (isLoggedIn) {
+            document.write("User is logged in.");
+        if (isAdmin) {
+            document.write("Access granted to admin dashboard.");
+        } else {
+            document.write("Access denied: User is not an admin.");
+        }
+        } else {
+        document.write("Access denied: User is not logged in.");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 7
+        document.write("Task 7"+"<br>");
+        const dayOfWeek = "Wednesday";
+        switch (dayOfWeek) {
+            case "Monday":
+                document.write("Start of a new week!");
+            break;
+            case "Tuesday":
+            case "Wednesday":
+            case "Thursday":
+                document.write("Wednesday - Mid-week grind.");
+            break;
+            case "Friday":
+                document.write("TGIF - Thank Goodness It's Friday!");
+            break;
+            case "Saturday":
+            case "Sunday":
+                document.write("Enjoy your weekend!");
+            break;
+            default:
+                document.write("That doesn't seem to be a valid day of the week.");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 8
+        document.write("Task 8"+"<br>");
+            let age2 = 54;
+            const minimumAgeForDiscount = 60;
+            let statusMessage = (age2 >= minimumAgeForDiscount) ? "Eligible for senior discount" : "Not eligible for senior discount";
+            document.write(statusMessage);
+            document.write("<br>"+"<br>");
+
+        //Task 9
+         document.write("Task 9"+"<br>");
+        const isAuthenticated = true;
+        const pageName = "Dashboard";
+        if (isAuthenticated && pageName === "Dashboard") {
+            document.write("Welcome to your private dashboard!");
+        } else {
+            document.write("You must be logged in to view this page.");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 10
+        document.write("Task 10"+"<br>");
+        const username = "";
+        const email = "user@example.com";
+        if (username || email) {
+            document.write("Validation successful: Either a username or email was provided.");
+            } else {
+            document.write("Error: Please provide either a username or an email address.");
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 11
+        document.write("Task 11"+"<br>");
+        let LoggedIn = false;
+        document.write("Before negation:", LoggedIn);
+        document.write("<br>");
+        if (!LoggedIn) {
+            document.write("User is NOT logged in. Displaying public content.");
+        }
+        document.write("<br>");
+        const isLoggedOut = !isLoggedIn;
+        document.write("Is user logged out?:", isLoggedOut);
+        document.write("<br>");
+        let hasPermission = true;
+        let isDenied = !hasPermission;
+        document.write("Is access denied?:", isDenied);
+        document.write("<br>"+"<br>");
+        
+        //Task 12
+        document.write("Task 12"+"<br>");
+        const currentYear = 2025;
+        if ((currentYear % 4 === 0 && currentYear % 100 !== 0) || (currentYear % 400 === 0)) {
+            document.write(`${currentYear} is a leap year.`);
+            } else {
+            document.write(`${currentYear} is not a leap year.`);
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 13
+        document.write("Task 13"+"<br>");
+        const password = "short";
+        const minimumLength = 8;
+        if (password.length >= minimumLength) {
+            document.write("Password length is valid.");
+            } else {
+            document.write(`Error: Password must be at least ${minimumLength} characters long.`);
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 14
+        document.write("Task 14"+"<br>");
+        let number1 = 10;
+        if (number1 % 3 === 0 && number1 % 5 === 0) {
+            document.write(`${number1} is divisible by both 3 and 5.`);
+        } else {
+            document.write(`${number1} is not divisible by both 3 and 5.`);
+        }
+        document.write("<br>"+"<br>");
+
+        //Task 15
+        document.write("Task 15"+"<br>");
+        let studentMarks = 65;
+        const passingThreshold = 40;
+        const distinctionThreshold = 75;
+        if (studentMarks >= passingThreshold) {
+            document.write(`The student passed with ${studentMarks} marks.`);
+            document.write("<br>");
+        if (studentMarks > distinctionThreshold) {
+            document.write("Congratulations! The student also achieved a distinction.");
+            } else {
+            document.write("The student passed, but did not score a distinction.");
+            }
+        } else {
+            document.write(`The student failed with ${studentMarks} marks.`);
+        }
+
+
+
+
+     </script>
+</body>
+</html>
