@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Day2</title>
+</head>
+<body>
+    <script>
+
+       //Task 1
+       const product1 = 30;
+       const product2 = 50;
+       const product3 = 70;
+       const totalprice=product1 + product2 + product3;
+       document.write("Task 1"+"<br>");
+       document.write("The total price of 3 products is: "+totalprice +"<br>"+"<br>");
+
+       //Task 2
+       const number = 8;
+       const remainder = number % 2;
+       if(remainder ===0){
+           document.write("Task 2"+"<br>");
+           document.write(number + "  is an Even number"+"<br>"+"<br>");
+       }else{
+           document.write(number + "  is an Odd number");
+       }
+
+       //Task 3
+        document.write("Task 3"+"<br>");
+        document.write("Incrementing a number : "+"<br>");
+        for(let i=1;i<=10;i++){
+            document.write(i + "<br>");
+        }
+        document.write("<br>");
+
+       //Task 4
+       document.write("Task 4"+"<br>");
+        const userAge = 25;
+        const votingAge = 18;
+        if(userAge>=votingAge){
+            document.write("Eligible to Vote!");
+        }else{
+            document.write("Not eligible to vote");
+        }
+        document.write("<br>"+"<br>");
+
+        
+        //Task 5
+        document.write("Task 5"+"<br>");
+        let str1 = "Hello";
+        let str2 = "Hello";
+        let str3 = "Hai";
+        document.write(str1==str2);
+        document.write("<br>");
+        document.write(str2===str3);
+        document.write("<br>"+"<br>");
+
+        //Task 6
+        document.write("Task 6"+"<br>");
+        let userEmail = "example@gmail.com";
+        let userPassword = "Password123";
+        if(userEmail && userPassword){
+            document.write("Email And Password are valid");
+        }else{
+            document.write("Error: Please enter a valid email and password.");
+        }
+         document.write("<br>"+"<br>");
+
+        //Task 7
+        document.write("Task 7"+"<br>");
+        let walletBalance = 500.00;
+        const depositAmount = 170.75;
+        walletBalance += depositAmount;
+        const withdrawalAmount = 150.00;
+        walletBalance -= withdrawalAmount;
+        document.write("Wallet Balance is : " + walletBalance);
+        document.write("<br>"+"<br>");
+
+        //Task 8
+        document.write("Task 8"+"<br>");
+        let productq1 = 20;
+        let status = (productq1 > 0)? "In Stock" : "Out of Stock";
+        document.write("Product Status : " + status + "<br>");
+        let productq2 = 0;
+        let status1 = (productq2 > 0)? "In Stock" : "Out of Stock";
+        document.write("Product Status : " + status1 + "<br>");
+        document.write("<br>");
+
+         //Task 9
+          document.write("Task 9"+"<br>");
+          let numberone = 40;
+          let numbertwo = 20;
+          if(numberone > numbertwo){
+            document.write(numberone + " is greater than "+ numbertwo);
+          }else{
+            document.write(numberone + " is less than "+ numbertwo);
+        }
+        document.write("<br>"+"<br>");
+        
+        //Task 10
+         document.write("Task 10"+"<br>");
+         let carttotal = 100;
+         let discount = 10;
+         if(carttotal > 50){
+            let discountAmount = (carttotal * discount)/100;
+            document.write("Discounted Amount: " + discountAmount + "  Discount is Applied");
+         }else{
+            document.write("Discount Not Applied")
+         }
+         document.write("<br>"+"<br>");
+
+         //Task 11
+         document.write("Task 11"+"<br>");
+         let email = "example@gmail.com";
+         let phonenumber = "9654324525";
+         document.write("Email: " +email || +"phonenumber: " +phonenumber);
+         document.write("<br>"+"<br>");
+
+         //Task 12
+         document.write("Task 12"+"<br>");
+         function calculateBOGO(price, quantity) {
+            let itemsToCharge;
+            if (quantity >= 2 && price > 0) {
+                itemsToCharge = Math.ceil(quantity / 2);
+            } else {
+                itemsToCharge = quantity;
+            }
+            const totalCost = itemsToCharge * price;
+            return totalCost;
+            }
+            const itemPrice = 50; 
+            document.write(`Buying 1 item: $${calculateBOGO(itemPrice, 1)}`);
+            document.write("<br>");
+            document.write(`Buying 2 items: $${calculateBOGO(itemPrice, 2)}`);
+            document.write("<br>");
+            document.write(`Buying 3 items: $${calculateBOGO(itemPrice, 3)}`);
+            document.write("<br>"+"<br>");
+
+        //Task 13
+         document.write("Task 13"+"<br>");
+        function isLeapYear(year) {
+            if ((year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0)) {
+            return true;
+            } else {
+            return false;
+            }
+        }
+        const year1 = 2024;
+        document.write(`${year1} is a leap year? ${isLeapYear(year1)}`);
+        document.write("<br>");
+        const year2 = 2026;
+        document.write(`${year2} is a leap year? ${isLeapYear(year2)}`);
+        document.write("<br>"+"<br>");
+
+        //Task 14
+         document.write("Task 14"+"<br>");
+         function calculateRectangleArea(width, height) {
+            const area = width * height;
+            return area;
+        }
+        const width = 10;
+        const height = 5;
+        const area = calculateRectangleArea(width, height);
+        document.write("Area of Rectangle = " + area);
+        document.write("<br>"+"<br>");
+
+        //Task 15
+        document.write("Task 15"+"<br>");
+        function isLeapYearEasy(year) {
+            return (year % 4 === 0 && year % 100 !== 0) || (year % 400 === 0);
+        }
+        const testYear1 = 2024;
+        const result1 = isLeapYearEasy(testYear1);
+        document.write(`${testYear1} is a leap year? ${result1}`);
+        document.write("<br>");
+        const testYear2 = 2029;
+        const result2 = isLeapYearEasy(testYear2);
+        document.write(`${testYear2} is a leap year? ${result2}`);
+        document.write("<br>"+"<br>");
+
+
+
+
+
+
+    </script>
+</body>
+</html>
